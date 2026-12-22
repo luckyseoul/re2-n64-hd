@@ -1,0 +1,15 @@
+# Only the comparison website and its lossless preview images belong here.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/viewer.css
+!/viewer.js
+!/samples.js
+!/previews/
+/previews/*
+!/previews/[0-9a-f][0-9a-f]/
+/previews/*/*
+!/previews/*/*.webp
+!/previews/*/*.png
